@@ -11,7 +11,7 @@ export const softwareEngineeringProjects = {
       title: 'DoPolitics',
       linkUrl: 'https://dopolitics.org',
       linkText: 'Visit Live Site',
-      description: 'Enter a street address and see everyone elected to hold power over it: your members of Congress, with their attendance, pay and the bill behind every vote, and your state officials in all 50 states, from legislators to courts, utility commissions and elected boards, with what each office does and when you get a say. Built backend-first in Python with FastAPI and PostgreSQL/PostGIS: the address is geocoded with the Census and matched to its districts with point-in-polygon queries, then discarded, never stored or logged. Seven Render cron jobs load votes, bills and state offices, including from State Officeholders, a public-domain dataset I built and validate in CI. Claude drafts plain-language summaries and office descriptions only from official sources, and I reviewed all 1,100+ by hand before launch.'
+      description: 'Enter a street address and see everyone elected to hold power over it: your members of Congress, with their votes, attendance and pay, and your state officials in all 50 states, from legislators to courts and elected boards. Built backend-first in Python with FastAPI and PostgreSQL/PostGIS: the address is geocoded and matched to its districts with point-in-polygon queries, then discarded, never stored. Seven Render cron jobs load votes, bills and state offices, the last from State Officeholders, my public-domain dataset. Claude drafts plain-language summaries only from official sources, and I reviewed all 1,100+ by hand.'
     },
     {
       imageSrc: '/state-officeholders.png',
