@@ -25,3 +25,6 @@ dist-ssr
 
 # Playwright MCP screenshots and logs
 .playwright-mcp/
+
+# Notes passed between Claude sessions; never committed
+.handoff/
