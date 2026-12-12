@@ -7,11 +7,19 @@ export const softwareEngineeringProjects = {
   professional: [
     {
       imageSrc: '/dopolitics.png',
-      imageAlt: 'DoPolitics showing the officials for the Illinois State Capitol and the representative\'s attendance, pay and votes',
+      imageAlt: 'DoPolitics showing the officials for the Illinois State Capitol and Senator Tammy Duckworth\'s attendance, pay and votes',
       title: 'DoPolitics',
       linkUrl: 'https://dopolitics.org',
       linkText: 'Visit Live Site',
-      description: 'Enter a street address and see your two U.S. senators and your representative, how often they show up to vote, what they\'re paid, and the bill behind every vote. Built backend-first in Python with FastAPI and PostgreSQL/PostGIS: the address is geocoded with the Census and matched to its district with a point-in-polygon query, then discarded, never stored or logged. Nightly Render cron jobs load new votes and bills, and Claude drafts plain-language summaries that I review before they\'re marked reviewed, with retries, a spending cap and monthly tested backups behind them.'
+      description: 'Enter a street address and see everyone elected to hold power over it: your members of Congress, with their attendance, pay and the bill behind every vote, and your state officials in all 50 states, from legislators to courts, utility commissions and elected boards, with what each office does and when you get a say. Built backend-first in Python with FastAPI and PostgreSQL/PostGIS: the address is geocoded with the Census and matched to its districts with point-in-polygon queries, then discarded, never stored or logged. Seven Render cron jobs load votes, bills and state offices, including from State Officeholders, a public-domain dataset I built and validate in CI. Claude drafts plain-language summaries and office descriptions only from official sources, and I reviewed all 1,100+ by hand before launch.'
+    },
+    {
+      imageSrc: '/state-officeholders.png',
+      imageAlt: 'The State Officeholders README on GitHub, with its passing CI badge and what the dataset covers',
+      title: 'State Officeholders',
+      linkUrl: 'https://github.com/jrwiegsDev/state-officeholders',
+      linkText: 'View on GitHub',
+      description: 'A public-domain dataset of every elected state office in the US, 439 offices across all 50 states: how each is chosen, who holds it, and a quoted official source for every fact. Each state is a YAML file checked against strict Pydantic models and a generated JSON Schema, with 205 tests, lint and type checks in GitHub Actions CI, plus a manually run source-check workflow that opens an issue when a curated seat is about to go empty. DoPolitics loads its newest data into PostgreSQL every night, checked against a pinned version of its models, to show state officials by street address.'
     },
     {
       imageSrc: '/asteroids.png',
