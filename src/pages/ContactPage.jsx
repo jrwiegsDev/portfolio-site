@@ -53,7 +53,7 @@ function ContactPage() {
           </div>
           <div className="contact-row">
             <span className="contact-label">GitHub:</span>
-            <img src="/GitHub_logo.png" alt="GitHub" className="contact-icon" />
+            <img src="/GitHub_logo.png" alt="GitHub" className="contact-icon contact-icon-invert" />
             <a className="contact-link" href="https://github.com/jrwiegsDev" target="_blank" rel="noopener noreferrer">View my profile!</a>
           </div>
           <div className="coffee-section">
